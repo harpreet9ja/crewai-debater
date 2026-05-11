@@ -1,0 +1,23 @@
+propose:
+  description: >
+    Propose a clear argument  in favor of the motion. The motion is: {motion}
+  expected_output: >
+    A well-structured argument that clearly states the position taken on the motion, supported by relevant evidence and reasoning.
+  agent: debaterOptimistic
+  output_file: output/propose.md
+
+oppose:
+  description: >
+    Oppose the motion with a clear argument. The motion is: {motion}
+  expected_output: >
+    A well-structured argument that clearly states the position taken against the motion, supported by relevant evidence and reasoning.
+  agent: debaterPessimistic
+  output_file: output/oppose.md
+
+decide:
+  description: >
+    Decide the winner of the debate based on the arguments presented. The motion is: {motion} based on which side is more convincing.
+  expected_output: >
+    A clear decision on the winner of the debate and why you pick that side as the winner.
+  agent: judge
+  output_file: output/decide.md
